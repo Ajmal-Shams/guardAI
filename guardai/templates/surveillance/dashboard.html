@@ -1,0 +1,20 @@
+{% extends "surveillance/base.html" %}
+{% block content %}
+
+<div class="card">
+    <h2>📡 Live Surveillance Feed</h2>
+    <p>Real-time face recognition & intrusion detection</p>
+    <img src="/video/" width="100%" style="border-radius:12px;margin-top:15px;">
+</div>
+
+<div class="card">
+    <h3>System Status</h3>
+    <p>
+        Camera: <span class="badge-ok">ACTIVE</span>
+    </p>
+    <p>
+        Detection Engine: <span class="badge-ok">RUNNING</span>
+    </p>
+</div>
+
+{% endblock %}

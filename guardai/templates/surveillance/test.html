@@ -1,0 +1,9 @@
+<h2>Test Authorization</h2>
+<form method="post" enctype="multipart/form-data">
+{% csrf_token %}
+<input type="file" name="image"><br>OR<br>
+<input type="file" name="video"><br><br>
+<button>Test</button>
+</form>
+
+<h3>{{result}}</h3>

@@ -1,0 +1,9 @@
+<h2>Add Authorized Person</h2>
+<form method="post" enctype="multipart/form-data">
+{% csrf_token %}
+<input name="name" placeholder="Person Name"><br><br>
+<input type="file" name="image"><br>OR<br>
+<input type="file" name="video"><br><br>
+<button>Add</button>
+</form>
+<p>{{msg}}</p>
